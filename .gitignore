@@ -1,0 +1,11 @@
+# Archivos locales Eclipse
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+.project
+.classpath
+.settings/
+
+# Archivos compliados de Maven
+target/
+*.class
